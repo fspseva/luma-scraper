@@ -1,0 +1,14 @@
+{
+  "name": "luma-scraper",
+  "version": "1.0.0",
+  "description": "Scrape host + guest contacts from Luma events, enrich with X/Twitter bios, flag VCs.",
+  "scripts": {
+    "login": "node login.js",
+    "scrape": "node scrape-luma.js",
+    "enrich": "node scrape-x-bios.js",
+    "postinstall": "playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.58.2"
+  }
+}

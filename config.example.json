@@ -1,0 +1,8 @@
+{
+  "email": "your-luma-email@example.com",
+  "guestCap": 100,
+  "events": [
+    { "name": "Example Event 1", "url": "https://luma.com/example-slug" },
+    { "name": "Example Event 2", "url": "https://luma.com/abc12345" }
+  ]
+}

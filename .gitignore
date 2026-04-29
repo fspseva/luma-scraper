@@ -1,0 +1,15 @@
+node_modules/
+
+# Personal config and auth — never commit
+config.json
+luma_session.json
+
+# Output files
+contacts.json
+contacts.csv
+x_bios.json
+enriched_contacts.json
+enriched_contacts.csv
+
+# OS
+.DS_Store
